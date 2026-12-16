@@ -164,12 +164,15 @@ You need stable Rust (edition 2024) and the Windows SDK from Visual Studio Build
 
 ## Downloads
 
-| Build | File |
-|-------|------|
-| Installer (per user, no admin rights) | `dist\RCAD-Viewer-Setup-0.1.0.exe` |
-| Portable | `RCAD Viewer.exe` |
+Get the latest build from the [Releases page](https://github.com/RCADLabs/RCAD-Viewer/releases/latest).
 
-The installer is not code-signed yet, so SmartScreen may ask you to choose *More info → Run anyway*. To rebuild it, install [Inno Setup](https://jrsoftware.org/isinfo.php), copy `target\release\rcadview.exe` over `RCAD Viewer.exe`, and run `ISCC installer\rcad-viewer.iss`.
+| Platform | File |
+|----------|------|
+| Windows 10 and 11 | `RCAD-Viewer-<version>-windows-x64-setup.exe` installer (per user, no admin rights), or the `-portable.exe` |
+| Linux x86-64 | `RCAD-Viewer-<version>-linux-x86_64.tar.gz` (experimental) |
+| macOS, Apple silicon | `RCAD-Viewer-<version>-macos-arm64.tar.gz` (experimental) |
+
+The Windows installer is not code-signed yet, so SmartScreen may ask you to choose *More info → Run anyway*. The Linux and macOS builds are plain archives built in CI. Some Windows-only features, such as file-type registration and printing, do not work there yet.
 
 ## Under the hood
 
