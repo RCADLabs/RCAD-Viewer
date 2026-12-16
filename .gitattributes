@@ -1,0 +1,11 @@
+* text=auto
+*.rs text eol=lf
+*.md text eol=lf
+*.rcadm text eol=lf
+*.rcada text eol=lf
+*.rcadd text eol=lf
+*.toml text eol=lf
+*.png binary
+*.ico binary
+*.ttf binary
+*.exe binary
