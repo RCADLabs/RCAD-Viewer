@@ -146,12 +146,6 @@ Register the headless server with your agent tool as a stdio MCP server, using a
 }
 ```
 
-With Claude Code:
-
-```powershell
-claude mcp add rcad-viewer -- "$env:LOCALAPPDATA\Programs\RCAD Viewer\RCAD Viewer.exe" --mcp --headless --automation-read-root C:\work\cad --automation-write-root C:\work\out
-```
-
 An agent opens a file with `doc_open`, reads it with `doc_inspect` and `render_preview`, sets it up with `view_set`, `section_set`, `components_set`, `explode_set` and `layers_set`, and writes PNG, STL, a WebGL page or a BOM with `doc_export`. Bridged to a window, it also gets `ui_inspect` and `ui_screenshot`. It can only open files below the read roots and only write below the write root; leave a root out and that direction is denied. The control channel listens on loopback only and wants a 256-bit token first. Start it with `--mcp` to see the tool list, or ask it `tools/list`.
 ## Get started
 
