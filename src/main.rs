@@ -8,6 +8,7 @@ mod markup;
 mod mcp;
 mod mesh;
 mod native;
+#[cfg(windows)]
 mod register;
 mod review;
 mod step;
@@ -313,10 +314,17 @@ fn main() -> eframe::Result {
         return Ok(());
     }
     match args.first().map(String::as_str) {
+        #[cfg(not(windows))]
+        Some("--register" | "--unregister") => {
+            eprintln!("File registration is only supported on Windows.");
+            std::process::exit(1);
+        }
+        #[cfg(windows)]
         Some("--register") => {
             let ok = register::register_current().is_ok();
             std::process::exit(if ok { 0 } else { 1 });
         }
+        #[cfg(windows)]
         Some("--unregister") => {
             register::unregister();
             return Ok(());
@@ -2209,6 +2217,7 @@ impl App {
                     ui.close();
                     self.open_modeler();
                 }
+                #[cfg(windows)]
                 if ui
                     .button("Set as default CAD viewer…")
                     .on_hover_text(
