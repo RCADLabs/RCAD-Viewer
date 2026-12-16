@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="256" height="256" role="img" aria-label="RCAD Viewer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="rgb(36, 99, 170)"/><stop offset="1" stop-color="rgb(10, 28, 58)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <g stroke="#fff" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="259.1,344.0 512.0,490.0 512.0,782.0 259.1,636.0" fill="rgb(104, 170, 235)"/>
+    <polygon points="764.9,344.0 764.9,636.0 512.0,782.0 512.0,490.0" fill="rgb(47, 120, 206)"/>
+    <polygon points="512.0,198.0 764.9,344.0 512.0,490.0 259.1,344.0" fill="rgb(232, 245, 255)"/>
+  </g>
+  <path d="M252 876 H772 M252 854 V898 M772 854 V898" stroke="rgb(255, 176, 59)" stroke-width="14" stroke-linecap="round" fill="none"/>
+</svg>
