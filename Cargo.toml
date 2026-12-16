@@ -27,7 +27,7 @@ serde_json = "1.0.157"
 tempfile = "3.27.0"
 truck-meshalgo = "0.4"
 truck-stepio = "0.3"
-wgpu = "30"
+wgpu = "31"
 zip = { version = "9.9.0", default-features = false, features = ["deflate", "aes-crypto"] }
 
 [dev-dependencies]
