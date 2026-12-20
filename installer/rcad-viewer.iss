@@ -1,6 +1,6 @@
 ; RCAD Viewer installer. Build with: ISCC installer\rcad-viewer.iss  (output: dist\)
 #define AppName "RCAD Viewer"
-#define AppVersion "0.1.0"
+#define AppVersion "0.2.0"
 #define AppExe "RCAD Viewer.exe"
 
 [Setup]
