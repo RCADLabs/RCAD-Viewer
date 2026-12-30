@@ -7,7 +7,7 @@ description = "A fast CAD viewer for DWG, DXF and 3D mesh files"
 
 [dependencies]
 ab_glyph = "0.2.33"
-acadrust = { version = "0.6.9", features = ["render", "import"] }
+acadrust = { version = "0.7.0", features = ["render", "import"] }
 anyhow = "1"
 cadmpeg-codec-creo = "0.7.7"
 cadmpeg-codec-edrawings = "0.7.7"
