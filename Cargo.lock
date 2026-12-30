@@ -30,14 +30,14 @@ checksum = "366ffbaa4442f4684d91e2cd7c5ea7c4ed8add41959a31447066e279e432b618"
 
 [[package]]
 name = "acadrust"
-version = "0.6.9"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a0dcab7f550953dff02252a0b941a47918142097d50071311135253f0c5fd84f"
+checksum = "1026488fb50e8c08052784dcfd193729d1321b894bd36ce5e90d7492d0ae2a9e"
 dependencies = [
  "anyhow",
  "bitflags 2.13.2",
  "byteorder",
- "earcutr 0.4.3",
+ "earcut",
  "encoding_rs",
  "flate2",
  "foldhash 0.2.0",
@@ -50,14 +50,12 @@ dependencies = [
  "nom 7.1.3",
  "oem_cp",
  "once_cell",
- "pollster 0.4.0",
  "quick-xml 0.36.2",
  "rayon",
  "ryu",
  "serde_json",
  "thiserror 2.0.21",
  "web-time",
- "wgpu",
  "whichever",
 ]
 
@@ -182,7 +180,7 @@ dependencies = [
  "objc2-foundation 0.3.2",
  "parking_lot",
  "percent-encoding",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
  "wl-clipboard-rs",
  "x11rb",
 ]
@@ -877,12 +875,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d8b14ccef22fc6f5a8f4d7d768562a182c04ce9a3b3157b91390b52ddfdf1a76"
 
 [[package]]
-name = "earcutr"
-version = "0.4.3"
+name = "earcut"
+version = "0.4.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "79127ed59a85d7687c409e9978547cffb7dc79675355ed22da6b66fd5f6ead01"
+checksum = "eeedff622a1014acd2094dd0f58bedf1b9ca88ecac19f268bcfac61ee51eaecb"
 dependencies = [
- "itertools 0.11.0",
  "num-traits",
 ]
 
@@ -1587,15 +1584,6 @@ name = "itertools"
 version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b0fd2260e829bddf4cb6ea802289de2f86d6a7a690192fbe91b3f46e0f2c8473"
-dependencies = [
- "either",
-]
-
-[[package]]
-name = "itertools"
-version = "0.11.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b1c173a5686ce8bfa551b3563d0c2170bf24ca44da99c7ca4bfdab5418c3fe57"
 dependencies = [
  "either",
 ]
@@ -2454,7 +2442,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "54a351c59c9045dfd196da7bc84279dbe6d891c2fc0bb19b988de169dd60f1c9"
 dependencies = [
  "libc",
- "windows-sys 0.52.0",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
@@ -2863,7 +2851,7 @@ dependencies = [
  "cadmpeg-codec-sldprt",
  "cadmpeg-ir",
  "cadmpeg-tessellate",
- "earcutr 0.5.0",
+ "earcutr",
  "eframe",
  "embed-resource",
  "flate2",
